@@ -8,6 +8,7 @@
         {%- if p.status %}{% if p.coauthors or p.venue %} {% endif %}<span class="tag{% if p.status_live %} live{% endif %}">{{ p.status }}</span>{% endif -%}
     </div>
     {% endif %}
+    {% if p.funding %}<div class="pub-meta">{{ p.funding }}</div>{% endif %}
     {% if p.links or p.coverage or p.abstract or p.bibtex %}
     {% assign uid = p.title | slugify %}
     <div class="pub-links">
